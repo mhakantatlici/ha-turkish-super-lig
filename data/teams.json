@@ -1,18 +1,74 @@
 [
   {
+    "id": "135676",
+    "name": "Alanyaspor"
+  },
+  {
+    "id": "138959",
+    "name": "Amedspor"
+  },
+  {
     "id": "133794",
     "name": "Beşiktaş"
   },
   {
-    "id": "133602",
+    "id": "134272",
+    "name": "Erzurumspor FK"
+  },
+  {
+    "id": "138977",
+    "name": "Eyüpspor"
+  },
+  {
+    "id": "133807",
     "name": "Fenerbahçe"
   },
   {
-    "id": "133604",
+    "id": "133804",
     "name": "Galatasaray"
   },
   {
-    "id": "133607",
+    "id": "138092",
+    "name": "Gaziantep FK"
+  },
+  {
+    "id": "133798",
+    "name": "Gençlerbirliği"
+  },
+  {
+    "id": "135891",
+    "name": "Göztepe"
+  },
+  {
+    "id": "133834",
+    "name": "Kasımpaşa"
+  },
+  {
+    "id": "133870",
+    "name": "Kocaelispor"
+  },
+  {
+    "id": "133835",
+    "name": "Konyaspor"
+  },
+  {
+    "id": "133797",
+    "name": "Samsunspor"
+  },
+  {
+    "id": "133796",
     "name": "Trabzonspor"
+  },
+  {
+    "id": "133885",
+    "name": "Çaykur Rizespor"
+  },
+  {
+    "id": "138951",
+    "name": "Çorum FK"
+  },
+  {
+    "id": "134589",
+    "name": "İstanbul Başakşehir"
   }
 ]
