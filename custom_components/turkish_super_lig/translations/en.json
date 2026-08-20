@@ -1,0 +1,17 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Choose your Turkish Süper Lig team",
+        "description": "Select the club you want to follow.",
+        "data": {
+          "team_id": "Team"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "This team is already configured.",
+      "cannot_connect": "Unable to load team data."
+    }
+  }
+}

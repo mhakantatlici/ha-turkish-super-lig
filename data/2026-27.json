@@ -1,0 +1,20 @@
+[
+  {
+    "round": 1,
+    "event_id": "2527724",
+    "date": "2026-08-16T18:30:00Z",
+    "home": "Beşiktaş",
+    "away": "Eyüpspor",
+    "competition": "Turkish Super Lig",
+    "venue": "Tüpraş Stadyumu"
+  },
+  {
+    "round": 2,
+    "event_id": null,
+    "date": "2026-08-23T17:00:00Z",
+    "home": "Alanyaspor",
+    "away": "Beşiktaş",
+    "competition": "Turkish Super Lig",
+    "venue": null
+  }
+]
